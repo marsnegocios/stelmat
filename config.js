@@ -55,15 +55,19 @@ window.CENTRAL_CONFIG = {
        cidade    - cidade
        data      - data no formato DD/MM/AAAA
        contexto  - trecho usado nas mensagens de evento (ou null p/ genéricas)
-       selo      - texto discreto exibido no topo da página (ou null)        */
+       selo      - texto discreto exibido no topo da página (ou null)
+       ref       - código neutro enviado na mensagem do WhatsApp no lugar dos
+                   dados da campanha (o visitante não vê cidade nem data).
+                   Se ausente, a mensagem mostra nome/cidade/data.            */
   campanhas: {
     sp_16122026: {
       nome: "Evento SP dezembro 2026",
       evento: "Evento empresarial São Paulo",
       cidade: "São Paulo",
       data: "16/12/2026",
-      contexto: "no evento em São Paulo",
-      selo: null,   // sem selo visível na página
+      contexto: null,  // mensagens genéricas, sem citar o evento
+      selo: null,      // sem selo visível na página
+      ref: "CN-01",    // código interno: CN-01 = evento empresarial SP, 16/12/2026
     },
     // exemplo_futuro_ddmmaaaa: {
     //   nome: "Feira X março 2027", evento: "Feira X", cidade: "Cuiabá",

@@ -22,6 +22,10 @@
 
   function linhaOrigem() {
     if (!temOrigem) return "";
+    if (camp && camp.ref) {
+      // Código neutro: a equipe identifica a origem sem expor cidade/data ao visitante
+      return "\n\nRef: " + camp.ref + (origem.rep ? "-" + origem.rep : "");
+    }
     var partes = [];
     if (camp) {
       partes.push(camp.nome);
