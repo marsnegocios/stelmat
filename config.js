@@ -12,7 +12,7 @@ window.CENTRAL_CONFIG = {
   /* ---------- 1. ATENDIMENTO COMERCIAL (Mars Negócios) ------------------- */
   whatsapp: {
     // Somente dígitos: 55 (Brasil) + DDD + número. Ex.: 5565993094475
-    // STATUS: número inicial informado pela Mars. CONFIRMAR antes da divulgação definitiva.
+    // Comercial Mars Negócios: (65) 99309-4475. Confirmado pela Mars em 16/12/2026.
     numero: "5565993094475",
   },
 
