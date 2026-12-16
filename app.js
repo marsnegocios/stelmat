@@ -21,7 +21,7 @@
   var modoEvento = !!(camp && camp.contexto);
 
   function linhaOrigem() {
-    if (!temOrigem) return "";
+    if (!temOrigem || C.mostrarOrigemNaMensagem === false) return "";
     if (camp && camp.ref) {
       // Código neutro: a equipe identifica a origem sem expor cidade/data ao visitante
       return "\n\nRef: " + camp.ref + (origem.rep ? "-" + origem.rep : "");

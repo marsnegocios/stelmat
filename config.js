@@ -34,16 +34,20 @@ window.CENTRAL_CONFIG = {
      "geral":  usadas em acessos sem campanha de evento.                    */
   mensagens: {
     evento: {
-      atendimento: "Olá! Conheci as soluções da Stelmat e Stelseg {contexto} e gostaria de conversar com a equipe comercial.",
-      proposta:    "Olá! Acessei a Central de Negócios da Stelmat e Stelseg e gostaria de solicitar uma proposta comercial para minha empresa ou instituição.",
-      parceria:    "Olá! Conheci a Stelmat e Stelseg {contexto} e tenho interesse em conversar sobre oportunidades de parceria comercial.",
+      atendimento: "Olá, gostaria de saber mais sobre produtos e serviços da Stelmat e Stelseg.",
+      proposta: "Olá, gostaria de saber mais sobre produtos e serviços da Stelmat e Stelseg.",
+      parceria: "Olá, gostaria de saber mais sobre produtos e serviços da Stelmat e Stelseg.",
     },
     geral: {
-      atendimento: "Olá! Acessei a Central de Negócios da Stelmat e Stelseg e gostaria de conversar com a equipe comercial.",
-      proposta:    "Olá! Acessei a Central de Negócios da Stelmat e Stelseg e gostaria de solicitar uma proposta comercial para minha empresa ou instituição.",
-      parceria:    "Olá! Acessei a Central de Negócios da Stelmat e Stelseg e tenho interesse em conversar sobre oportunidades de parceria comercial.",
+      atendimento: "Olá, gostaria de saber mais sobre produtos e serviços da Stelmat e Stelseg.",
+      proposta: "Olá, gostaria de saber mais sobre produtos e serviços da Stelmat e Stelseg.",
+      parceria: "Olá, gostaria de saber mais sobre produtos e serviços da Stelmat e Stelseg.",
     },
   },
+
+  /* Incluir a linha "Ref: ..." (origem da campanha) no fim da mensagem?
+     false = a mensagem fica somente com o texto acima.                     */
+  mostrarOrigemNaMensagem: false,
 
   /* ---------- 4. CAMPANHAS E EVENTOS ------------------------------------
      A chave é o valor de ?utm_campaign= na URL do QR Code.
