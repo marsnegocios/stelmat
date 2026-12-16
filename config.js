@@ -63,7 +63,7 @@ window.CENTRAL_CONFIG = {
       cidade: "São Paulo",
       data: "16/12/2026",
       contexto: "no evento em São Paulo",
-      selo: "São Paulo · 16 dez 2026",
+      selo: null,   // sem selo visível na página
     },
     // exemplo_futuro_ddmmaaaa: {
     //   nome: "Feira X março 2027", evento: "Feira X", cidade: "Cuiabá",
